@@ -1,8 +1,13 @@
 {
-  "merged": 9,
-  "prs": 9,
-  "repos": 7,
+  "merged": 12,
+  "prs": 15,
+  "repos": 8,
   "top": [
+    {
+      "merged": 3,
+      "prs": 6,
+      "repo": "moneytosms/Sva"
+    },
     {
       "merged": 2,
       "prs": 2,
@@ -22,11 +27,6 @@
       "merged": 1,
       "prs": 1,
       "repo": "Deltakit/deltakit"
-    },
-    {
-      "merged": 1,
-      "prs": 1,
-      "repo": "qutip/qutip"
     }
   ]
 }
