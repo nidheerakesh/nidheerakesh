@@ -15,16 +15,16 @@
   <circle cx="50" cy="34" r="6" fill="#7EE787"/>
   <text x="70" y="39" class="t">open source</text>
   <text x="426" y="39" class="s" text-anchor="end">@nidheerakesh</text>
-  <text x="34" y="96" class="big">12</text>
+  <text x="34" y="96" class="big">27</text>
   <text x="34" y="112" class="cap">PULL REQUESTS MERGED</text>
-  <text x="300" y="88" class="mid">15</text>
+  <text x="300" y="88" class="mid">27</text>
   <text x="300" y="104" class="capm">OPENED</text>
   <text x="392" y="88" class="mid">8</text>
   <text x="392" y="104" class="capm">PROJECTS</text>
   <line x1="34" y1="130" x2="426" y2="130" stroke="#30363D" stroke-width="1"/>
   <circle cx="39" cy="154" r="5" fill="#FFB6C1"/>
   <text x="52" y="158" class="lbl">moneytosms/Sva</text>
-  <text x="426" y="158" class="val">3 merged · 3 open</text>
+  <text x="426" y="158" class="val">18 merged</text>
   <circle cx="39" cy="180" r="5" fill="#B8CAE8"/>
   <text x="52" y="184" class="lbl">moneytosms/qcproj</text>
   <text x="426" y="184" class="val">2 merged</text>

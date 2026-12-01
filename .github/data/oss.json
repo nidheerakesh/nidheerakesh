@@ -1,11 +1,11 @@
 {
-  "merged": 12,
-  "prs": 15,
+  "merged": 27,
+  "prs": 27,
   "repos": 8,
   "top": [
     {
-      "merged": 3,
-      "prs": 6,
+      "merged": 18,
+      "prs": 18,
       "repo": "moneytosms/Sva"
     },
     {
