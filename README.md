@@ -218,18 +218,18 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/nidheerakesh/sahayi">
+        <a href="https://github.com/nidheerakesh/nidhee.tech">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/sahayi-dark.svg" />
-            <img src="./assets/projects/sahayi.svg" alt="sahayi" />
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/nidhee.tech-dark.svg" />
+            <img src="./assets/projects/nidhee.tech.svg" alt="nidhee.tech" />
           </picture>
         </a>
       </td>
       <td>
-        <a href="https://github.com/nidheerakesh/no-ai">
+        <a href="https://github.com/nidheerakesh/early-bird">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/no-ai-dark.svg" />
-            <img src="./assets/projects/no-ai.svg" alt="no-ai" />
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/early-bird-dark.svg" />
+            <img src="./assets/projects/early-bird.svg" alt="early-bird" />
           </picture>
         </a>
       </td>
