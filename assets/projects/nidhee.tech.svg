@@ -16,7 +16,7 @@
   <text x="70" y="39" class="t">nidhee.tech</text>
   <text x="366" y="39" class="s" text-anchor="end"></text>
   <text x="34" y="76" class="s">Personal portfolio at nidhee.tech</text>
-  <circle cx="39" cy="120" r="5" fill="#F7C9A8"/>
-  <text x="52" y="124" class="s">JavaScript</text>
+  <circle cx="39" cy="120" r="5" fill="#B8CAE8"/>
+  <text x="52" y="124" class="s">TypeScript</text>
   <text x="366" y="124" class="s" text-anchor="end">0 stars · 0 forks</text>
 </svg>
