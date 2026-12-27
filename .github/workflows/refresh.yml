@@ -25,7 +25,7 @@ jobs:
       - name: Test card generators
         run: python3 .github/scripts/test_cards.py
 
-      # 3D isometric contribution city, in the pastel palette.
+      # 3D isometric contribution city, in the chocolate palette.
       - name: Generate contribution city
         continue-on-error: true
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
@@ -65,11 +65,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/oss_card.py
-
-      - name: Refresh projects showcase
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/projects.py
 
       - name: Commit
         run: |

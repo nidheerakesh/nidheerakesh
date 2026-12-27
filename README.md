@@ -1,267 +1,97 @@
-<div align="center">
-  <img width="300" src="./assets/main.gif" alt="pixel art bunny" />
-  <br />
-  <br />
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2000&pause=3000&color=E0DFF1&center=true&repeat=false&width=600&height=60&lines=Greetings%2C+wanderer!+I'm+Nidhi!" alt="Greetings, wanderer! I'm Nidhi!" /></a>
-</div>
-
-<p align="center">
-  CS undergrad at IIIT Kottayam. Most of my work is in AI and machine learning,<br />
-  and I enjoy building things that other people can actually use.<br />
-  Lately I have been getting into open source, learning from projects<br />
-  maintained by people I admire and trying to give something back.
-</p>
-
-<br />
-
-<div align="center">
+<a href="https://nidhee.tech">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/currently-dark.png" />
-    <img src="./assets/headings/currently-light.png" alt="Currently" height="23" />
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/cake/hero-dark-still.webp" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cake/hero-light-still.webp" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/hero-dark.webp" />
+    <img src="./assets/cake/hero-light.webp" alt="Nidhi Rakesh, beside a chocolate layer cake that turns from its sweet side to its dark side" width="100%" />
   </picture>
-</div>
+</a>
 
-<p align="center">
-  <b>building:</b> FoundIt, a campus lost and found platform<br />
-  <b>contributing:</b> quantum open source, Cirq and QuTiP among them<br />
-  <b>learning:</b> graph machine learning and quantum software<br />
-  <b>open to:</b> internships and collaborations
-</p>
+I build graph machine learning that catches fraud and malware, and I'm looking for **ML or security engineering internships**. I bake, so my portfolio is a cake: [go and slice it](https://nidhee.tech).
 
-<br />
+[**Portfolio**](https://nidhee.tech) &nbsp;/&nbsp; [**Résumé**](https://nidhee.tech/NidhiRakesh_Resume.pdf) &nbsp;/&nbsp; [**LinkedIn**](https://www.linkedin.com/in/nidhi-rakesh-677a28311) &nbsp;/&nbsp; [**Email**](mailto:nidhirakesh2712@gmail.com)
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/tools-dark.png" />
-    <img src="./assets/headings/tools-light.png" alt="Tools and tech" height="23" />
-  </picture>
-</div>
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/projects-dark.webp" />
+  <img src="./assets/cake/projects-light.webp" alt="Projects" width="100%" />
+</picture>
+</h3>
 
-<div align="center">
+- [**APKSentinel**](https://nidhee.tech/projects/apksentinel/): takes an Android app apart, turns the evidence into a graph, and says whether it looks malicious and why. **0.958 F1** (one split, 84 test apps)
+- [**Quantum Volatility Forecaster**](https://nidhee.tech/projects/quantum-volatility/): small quantum circuits that forecast how much Bitcoin will move, tested fairly against classical models. **1.196 to 0.570 log loss** (classical still won, at 0.518)
+- [**Crypto Graph**](https://nidhee.tech/projects/crypto-graph/): finds illicit Bitcoin transactions, and checks whether a graph network really beats a strong simple model. **XGBoost 0.800 F1** (the graph network scored 0.632)
+- [**Loom**](https://nidhee.tech/projects/loom/): matches women in Kerala's self-help groups to paid work, and builds teams for orders too big for one person. **Won Girlathon 4.0**
+- [**Sahayi**](https://nidhee.tech/projects/sahayi/): teaches older people to use an Android phone in Malayalam and English, even offline. **97 lessons**
 
-  <img src="https://img.shields.io/badge/Python-E6E6FA?style=for-the-badge&logo=python&logoColor=black" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-E6E6FA?style=for-the-badge&logo=cplusplus&logoColor=black" alt="C++" />
-  <img src="https://img.shields.io/badge/C-E6E6FA?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Java-E6E6FA?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-E6E6FA?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-E6E6FA?style=for-the-badge&logo=typescript&logoColor=black" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-E6E6FA?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
-  <img src="https://img.shields.io/badge/Bash-E6E6FA?style=for-the-badge&logo=gnubash&logoColor=black" alt="Bash" />
-  <br />
+Also: [GitResume](https://github.com/nidheerakesh/GitResume), which turns public repos into a résumé with a source for every line, and [FoundIt](https://github.com/nidheerakesh/FoundIt), a campus lost and found.
 
-  <img src="https://img.shields.io/badge/React-FFB6C1?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-FFB6C1?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind-FFB6C1?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Radix_UI-FFB6C1?style=for-the-badge&logo=radixui&logoColor=white" alt="Radix UI" />
-  <img src="https://img.shields.io/badge/React_Flow-FFB6C1?style=for-the-badge" alt="React Flow" />
-  <img src="https://img.shields.io/badge/HTML5-FFB6C1?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-FFB6C1?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <br />
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/open-source-dark.webp" />
+  <img src="./assets/cake/open-source-light.webp" alt="Open source" width="100%" />
+</picture>
+</h3>
 
-  <img src="https://img.shields.io/badge/Node.js-E6E6FA?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-E6E6FA?style=for-the-badge&logo=express&logoColor=black" alt="Express" />
-  <img src="https://img.shields.io/badge/FastAPI-E6E6FA?style=for-the-badge&logo=fastapi&logoColor=black" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-E6E6FA?style=for-the-badge&logo=flask&logoColor=black" alt="Flask" />
-  <img src="https://img.shields.io/badge/Uvicorn-E6E6FA?style=for-the-badge" alt="Uvicorn" />
-  <img src="https://img.shields.io/badge/Pydantic-E6E6FA?style=for-the-badge&logo=pydantic&logoColor=black" alt="Pydantic" />
-  <img src="https://img.shields.io/badge/Firebase-E6E6FA?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/MySQL-E6E6FA?style=for-the-badge&logo=mysql&logoColor=black" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-E6E6FA?style=for-the-badge&logo=sqlite&logoColor=black" alt="SQLite" />
-  <br />
+Merged work in quantum software:
 
-  <img src="https://img.shields.io/badge/PyTorch-FFB6C1?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/PyTorch_Geometric-FFB6C1?style=for-the-badge" alt="PyTorch Geometric" />
-  <img src="https://img.shields.io/badge/TensorFlow-FFB6C1?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-FFB6C1?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/XGBoost-FFB6C1?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/NumPy-FFB6C1?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-FFB6C1?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NetworkX-FFB6C1?style=for-the-badge" alt="NetworkX" />
-  <img src="https://img.shields.io/badge/OpenAI_API-FFB6C1?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
-  <img src="https://img.shields.io/badge/Gemini-FFB6C1?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <br />
+- **Cirq**: fixed wrong unitaries when control values were given as booleans. [#8420](https://github.com/quantumlib/Cirq/pull/8420)
+- **Deltakit**: corrected the public exports of two modules, with a regression test for every namespace module. [#394](https://github.com/Deltakit/deltakit/pull/394)
+- **tqec**: moved a docs-only package out of the runtime dependencies, and corrected the user guide. [#1114](https://github.com/tqec/tqec/pull/1114), [#1112](https://github.com/tqec/tqec/pull/1112)
+- **QuTiP**: repaired broken links, code blocks and commands in the install guide. [#3046](https://github.com/qutip/qutip/pull/3046)
+- **Amazon Braket Examples**: made notebooks on hyperparameters and optimizers findable. [#965](https://github.com/amazon-braket/amazon-braket-examples/pull/965)
 
-  <img src="https://img.shields.io/badge/Cirq-E6E6FA?style=for-the-badge" alt="Cirq" />
-  <img src="https://img.shields.io/badge/QuTiP-E6E6FA?style=for-the-badge" alt="QuTiP" />
-  <img src="https://img.shields.io/badge/Amazon_Braket-E6E6FA?style=for-the-badge&logo=amazonwebservices&logoColor=black" alt="Amazon Braket" />
-  <br />
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/awards-dark.webp" />
+  <img src="./assets/cake/awards-light.webp" alt="Awards" width="100%" />
+</picture>
+</h3>
 
-  <img src="https://img.shields.io/badge/Git-FFB6C1?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-FFB6C1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-FFB6C1?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Linux-FFB6C1?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Postman-FFB6C1?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Vercel-FFB6C1?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Figma-FFB6C1?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Replit-FFB6C1?style=for-the-badge&logo=replit&logoColor=white" alt="Replit" />
+- **Winner**, Girlathon 4.0, GDG MACE, 2026
+- **Finalist**, India Runs on Voice, Scaler x Wispr Flow, 2026
+- **Finalist**, Shaastra CTF, IIT Madras, 2026
+- **Finalist**, FinShield Hackathon, Bank of India and IIT Hyderabad, 2025
+- **Finalist**, AlgoUtsav, NIT Rourkela
+- **Finalist**, Beach Hack Season 7
+- **Selected**, Amazon ML Summer School, 2026
 
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/stats-dark.png" />
-    <img src="./assets/headings/stats-light.png" alt="GitHub stats" height="23" />
-  </picture>
-</div>
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/numbers-dark.webp" />
+  <img src="./assets/cake/numbers-light.webp" alt="In numbers" width="100%" />
+</picture>
+</h3>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/github-card-dark.svg" />
-    <img src="./assets/github-card.svg" alt="GitHub stats" />
+    <img src="./assets/github-card.svg" alt="GitHub contributions this year, with commits, pull requests and repositories" width="405" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dsa-card-dark.svg" />
+    <img src="./assets/dsa-card.svg" alt="Problems solved and ratings on LeetCode, Codeforces and CodeChef" width="405" />
   </picture>
   <br />
   <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-card-dark.svg" />
-    <img src="./assets/streak-card.svg" alt="Contribution streak" />
-  </picture>
+  <img src="./profile-3d-contrib/profile-customize.svg" width="100%" alt="A year of contributions as a 3D city" />
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-card-dark.svg" />
-    <img src="./assets/langs-card.svg" alt="Top languages" />
-  </picture>
-</div>
+<h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/about-dark.webp" />
+  <img src="./assets/cake/about-light.webp" alt="About me" width="100%" />
+</picture>
+</h3>
 
-<br />
+I study Computer Science with AI and Data Science at IIIT Kottayam. The problems I like best are the ones where the evidence is all connected: accounts passing money along, code calling other code, people whose skills fit together.
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/city-dark.png" />
-    <img src="./assets/headings/city-light.png" alt="My contribution city" height="23" />
-  </picture>
-</div>
+- **Languages:** Python, C, C++, TypeScript, JavaScript, SQL
+- **ML and data:** PyTorch, PyTorch Geometric, scikit-learn, XGBoost, NumPy, Pandas, Cirq
+- **Web:** React, Node.js, FastAPI, Firebase, Vite
+- **Tools:** Git, Linux, Docker, LaTeX
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-customize.svg" width="90%" alt="3D contribution calendar" />
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/oss-dark.png" />
-    <img src="./assets/headings/oss-light.png" alt="Open source" height="23" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/oss-card-dark.svg" />
-    <img src="./assets/oss-card.svg" alt="Open source contributions" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/dsa-dark.png" />
-    <img src="./assets/headings/dsa-light.png" alt="DSA and CP" height="23" />
-  </picture>
-</div>
-
-<div align="center">
-  <a href="https://codolio.com/profile/nidhirakesh05" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dsa-card-dark.svg" />
-      <img src="./assets/dsa-card.svg" alt="DSA and CP stats" />
-    </picture>
-  </a>
-  <br />
-  <br />
-  <a href="https://codeforces.com/profile/nidhirakesh05" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-E6E6FA?style=for-the-badge&logo=codeforces&logoColor=5F78A7&labelColor=E7EEF8" alt="Codeforces" />
-  </a>
-  &nbsp;
-  <a href="https://www.codechef.com/users/nidhirakesh05" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-FFB6C1?style=for-the-badge&logo=codechef&logoColor=5F78A7&labelColor=E7EEF8" alt="CodeChef" />
-  </a>
-  &nbsp;
-  <a href="https://codolio.com/profile/nidhirakesh05" target="_blank">
-    <img src="https://img.shields.io/badge/Codolio_Portfolio-B8CAE8?style=for-the-badge&logo=codeclimate&logoColor=5F78A7&labelColor=E7EEF8" alt="Codolio portfolio" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/built-dark.png" />
-    <img src="./assets/headings/built-light.png" alt="Things I've built" height="23" />
-  </picture>
-</div>
-
-<!-- PROJECTS:START -->
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/nidheerakesh/loom">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/loom-dark.svg" />
-            <img src="./assets/projects/loom.svg" alt="loom" />
-          </picture>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/nidheerakesh/AEON">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/AEON-dark.svg" />
-            <img src="./assets/projects/AEON.svg" alt="AEON" />
-          </picture>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/nidheerakesh/nidhee.tech">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/nidhee.tech-dark.svg" />
-            <img src="./assets/projects/nidhee.tech.svg" alt="nidhee.tech" />
-          </picture>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/nidheerakesh/early-bird">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/early-bird-dark.svg" />
-            <img src="./assets/projects/early-bird.svg" alt="early-bird" />
-          </picture>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-<!-- PROJECTS:END -->
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/headings/hello-dark.png" />
-    <img src="./assets/headings/hello-light.png" alt="Say hello" height="23" />
-  </picture>
-</div>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/nidhi-rakesh-677a28311" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-B8CAE8?style=for-the-badge&logo=linkedin&logoColor=5F78A7&labelColor=E7EEF8" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:nidhirakesh24bcd06@iiitkottayam.ac.in">
-    <img src="https://img.shields.io/badge/Email-FFD9E0?style=for-the-badge&logo=gmail&logoColor=5F78A7&labelColor=E7EEF8" alt="Email" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/footer_banner.png" width="70%" alt="keep sprouting & creating!" />
-  <br />
-  <br />
-  <img src="https://komarev.com/ghpvc/?username=nidheerakesh&label=visitors&color=FFB6C1&labelColor=E6E6FA&style=for-the-badge" alt="Visitor count" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/foot-dark.webp" />
+  <img src="./assets/cake/foot-light.webp" alt="" width="100%" />
+</picture>

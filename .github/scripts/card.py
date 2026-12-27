@@ -9,38 +9,33 @@ image services this replaced were permanently over quota.
 import json
 import urllib.request
 
-# Palette, sampled from the pixel art in assets/.
-CREAM = "#FDF6EC"
-PINK = "#FFB6C1"
-PINK_SOFT = "#FFD9E0"
-LAVENDER = "#E6E6FA"
-INK = "#5F78A7"
-PALE = "#E7EEF8"
-BROWN = "#8B5E4B"
+# Palette, shared with nidhee.tech: chocolate sponge and strawberry cream.
+PINK = "#FFB0CA"
+LAVENDER = "#E9C7A8"  # Caramel. The name is kept because the other cards import it.
 
 # Colour ramp for anything needing several distinguishable pastels (languages,
 # platform rows). Ordered so neighbours stay distinguishable. The pastels carry
 # enough chroma to read on both backgrounds, so the ramp is shared by themes.
-RAMP = [PINK, "#B8CAE8", LAVENDER, "#F7C9A8", "#C7E3D4", "#D9C2E9"]
+RAMP = [PINK, "#E9C7A8", "#E0568C", "#C08A6C", "#FFF1EA", "#A8717F"]
 
 # Each card is rendered once per theme and selected in the README with
 # <picture> + prefers-color-scheme, because an SVG served through GitHub's
 # image proxy cannot react to the reader's theme on its own.
 THEMES = {
     "light": {
-        "bg": CREAM,
-        "border": PINK_SOFT,
-        "ink": INK,
-        "text": BROWN,
-        "pale": PALE,
+        "bg": "#34180F",
+        "border": "#704638",
+        "ink": "#FFF1EA",
+        "text": "#DCB9AA",
+        "pale": "#4D2A1F",
     },
     "dark": {
-        "bg": "#0D1117",
-        "border": "#30363D",
-        "ink": "#E6EDF3",
-        "text": "#8B949E",
-        "pale": "#21262D",
-        "accent": "#7EE787",
+        "bg": "#120C0C",
+        "border": "#4D3532",
+        "ink": "#F8E9E6",
+        "text": "#BFA39D",
+        "pale": "#2A1A18",
+        "accent": "#FF8FC0",
     },
 }
 
@@ -51,14 +46,20 @@ def style(theme="light"):
     palette = THEMES[theme]
     ink, text = palette["ink"], palette["text"]
     return f"""    .t {{ font: 600 17px 'Segoe UI', Ubuntu, sans-serif; fill: {ink}; }}
-    .s {{ font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: {text}; opacity: .75; }}
+    .s {{ font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: {text};  }}
     .big {{ font: 700 38px 'Segoe UI', Ubuntu, sans-serif; fill: {ink}; }}
     .mid {{ font: 700 20px 'Segoe UI', Ubuntu, sans-serif; fill: {ink}; text-anchor: middle; }}
-    .cap {{ font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: {text}; opacity: .7; letter-spacing: .8px; }}
-    .capm {{ font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: {text}; opacity: .7; letter-spacing: .8px; text-anchor: middle; }}
+    .cap {{ font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: {text};  letter-spacing: .8px; }}
+    .capm {{ font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: {text};  letter-spacing: .8px; text-anchor: middle; }}
     .lbl {{ font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: {text}; }}
     .val {{ font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: {ink}; text-anchor: end; }}
     .pill {{ font: 500 10px 'Segoe UI', Ubuntu, sans-serif; fill: {ink}; text-anchor: middle; }}"""
+
+
+# A small slice of cake beside every title.
+LAYERS = """  <rect x="34" y="24" width="22" height="6" rx="1.5" fill="#C08A6C"/>
+  <rect x="34" y="31" width="22" height="3" rx="1.5" fill="#FFB0CA"/>
+  <rect x="34" y="35" width="22" height="6" rx="1.5" fill="#7A4A3C"/>"""
 
 
 def num(value):
@@ -107,16 +108,15 @@ def wrap(text, limit, lines):
 
 
 def frame(width, height, title, subtitle="", body="", theme="light"):
-    """Open a card: rounded panel, soft border, two header dots, title."""
+    """Open a card: rounded panel, soft border, a layer of cream between two of sponge, title."""
     palette = THEMES[theme]
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{esc(title)}">
   <style>
 {style(theme)}
   </style>
   <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="{palette['bg']}" stroke="{palette['border']}" stroke-width="2"/>
-  <circle cx="34" cy="34" r="6" fill="{PINK}"/>
-  <circle cx="50" cy="34" r="6" fill="{palette.get('accent', LAVENDER)}"/>
-  <text x="70" y="39" class="t">{esc(title)}</text>
+{LAYERS}
+  <text x="66" y="39" class="t">{esc(title)}</text>
   <text x="{width - 34}" y="39" class="s" text-anchor="end">{esc(subtitle)}</text>
 {body}</svg>
 """

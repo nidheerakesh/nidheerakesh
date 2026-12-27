@@ -157,7 +157,7 @@ def render_stats(stats, theme="light"):
             f'  <text x="{x}" y="{y + 16}" class="capm">{label}</text>\n'
         )
 
-    return frame(460, 262, "github", f"@{USER}", body, theme)
+    return frame(460, 272, "github", f"@{USER}", body, theme)
 
 
 def render_langs(languages, theme="light"):

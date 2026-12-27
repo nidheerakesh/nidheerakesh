@@ -17,7 +17,7 @@ from datetime import date
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from card import (  # noqa: E402
-    LAVENDER, PINK, THEMES, UA,
+    LAVENDER, LAYERS, PINK, THEMES, UA,
     dim, esc, num, style, write_themed,
 )
 
@@ -29,7 +29,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 CACHE = ROOT / ".github" / "data" / "stats.json"
 OUT = ROOT / "assets" / "dsa-card.svg"
 
-ROW_COLORS = {"LeetCode": PINK, "Codeforces": "#B8CAE8", "CodeChef": LAVENDER}
+ROW_COLORS = {"LeetCode": PINK, "Codeforces": "#E0568C", "CodeChef": LAVENDER}
 
 
 def get(url, data=None, headers=None, timeout=20):
@@ -249,9 +249,8 @@ def render(all_stats, stale, theme="light"):
 {style(theme)}
   </style>
   <rect x="1" y="1" width="458" height="270" rx="14" fill="{palette['bg']}" stroke="{palette['border']}" stroke-width="2"/>
-  <circle cx="34" cy="34" r="6" fill="{PINK}"/>
-  <circle cx="50" cy="34" r="6" fill="{LAVENDER}"/>
-  <text x="70" y="39" class="t">dsa &amp; cp</text>
+{LAYERS}
+  <text x="66" y="39" class="t">dsa &amp; cp</text>
   <text x="426" y="39" class="s" text-anchor="end">@{esc(LEETCODE)}</text>
   <text x="34" y="92" class="big"{dim(total)}>{num(total)}</text>
   <text x="34" y="107" class="cap">TOTAL SOLVED</text>

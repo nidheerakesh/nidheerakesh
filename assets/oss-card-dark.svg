@@ -1,19 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="302" viewBox="0 0 460 302" role="img" aria-label="open source">
   <style>
-    .t { font: 600 17px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; }
-    .s { font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .75; }
-    .big { font: 700 38px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; }
-    .mid { font: 700 20px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: middle; }
-    .cap { font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .7; letter-spacing: .8px; }
-    .capm { font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .7; letter-spacing: .8px; text-anchor: middle; }
-    .lbl { font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
-    .val { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: end; }
-    .pill { font: 500 10px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: middle; }
+    .t { font: 600 17px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; }
+    .s { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  }
+    .big { font: 700 38px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; }
+    .mid { font: 700 20px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: middle; }
+    .cap { font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  letter-spacing: .8px; }
+    .capm { font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  letter-spacing: .8px; text-anchor: middle; }
+    .lbl { font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D; }
+    .val { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: end; }
+    .pill { font: 500 10px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: middle; }
   </style>
-  <rect x="1" y="1" width="458" height="300" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-  <circle cx="34" cy="34" r="6" fill="#FFB6C1"/>
-  <circle cx="50" cy="34" r="6" fill="#7EE787"/>
-  <text x="70" y="39" class="t">open source</text>
+  <rect x="1" y="1" width="458" height="300" rx="14" fill="#120C0C" stroke="#4D3532" stroke-width="2"/>
+  <rect x="34" y="24" width="22" height="6" rx="1.5" fill="#C08A6C"/>
+  <rect x="34" y="31" width="22" height="3" rx="1.5" fill="#FFB0CA"/>
+  <rect x="34" y="35" width="22" height="6" rx="1.5" fill="#7A4A3C"/>
+  <text x="66" y="39" class="t">open source</text>
   <text x="426" y="39" class="s" text-anchor="end">@nidheerakesh</text>
   <text x="34" y="96" class="big">30</text>
   <text x="34" y="112" class="cap">PULL REQUESTS MERGED</text>
@@ -21,20 +22,20 @@
   <text x="300" y="104" class="capm">OPENED</text>
   <text x="392" y="88" class="mid">8</text>
   <text x="392" y="104" class="capm">PROJECTS</text>
-  <line x1="34" y1="130" x2="426" y2="130" stroke="#30363D" stroke-width="1"/>
-  <circle cx="39" cy="154" r="5" fill="#FFB6C1"/>
+  <line x1="34" y1="130" x2="426" y2="130" stroke="#4D3532" stroke-width="1"/>
+  <circle cx="39" cy="154" r="5" fill="#FFB0CA"/>
   <text x="52" y="158" class="lbl">moneytosms/Sva</text>
   <text x="426" y="158" class="val">21 merged</text>
-  <circle cx="39" cy="180" r="5" fill="#B8CAE8"/>
+  <circle cx="39" cy="180" r="5" fill="#E9C7A8"/>
   <text x="52" y="184" class="lbl">moneytosms/qcproj</text>
   <text x="426" y="184" class="val">2 merged</text>
-  <circle cx="39" cy="206" r="5" fill="#E6E6FA"/>
+  <circle cx="39" cy="206" r="5" fill="#E0568C"/>
   <text x="52" y="210" class="lbl">tqec/tqec</text>
   <text x="426" y="210" class="val">2 merged</text>
-  <circle cx="39" cy="232" r="5" fill="#F7C9A8"/>
+  <circle cx="39" cy="232" r="5" fill="#C08A6C"/>
   <text x="52" y="236" class="lbl">quantumlib/Cirq</text>
   <text x="426" y="236" class="val">1 merged</text>
-  <circle cx="39" cy="258" r="5" fill="#C7E3D4"/>
+  <circle cx="39" cy="258" r="5" fill="#FFF1EA"/>
   <text x="52" y="262" class="lbl">Deltakit/deltakit</text>
   <text x="426" y="262" class="val">1 merged</text>
 </svg>

@@ -1,43 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="210" viewBox="0 0 460 210" role="img" aria-label="languages">
   <style>
-    .t { font: 600 17px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; }
-    .s { font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .75; }
-    .big { font: 700 38px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; }
-    .mid { font: 700 20px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: middle; }
-    .cap { font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .7; letter-spacing: .8px; }
-    .capm { font: 400 9px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; opacity: .7; letter-spacing: .8px; text-anchor: middle; }
-    .lbl { font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8B949E; }
-    .val { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: end; }
-    .pill { font: 500 10px 'Segoe UI', Ubuntu, sans-serif; fill: #E6EDF3; text-anchor: middle; }
+    .t { font: 600 17px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; }
+    .s { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  }
+    .big { font: 700 38px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; }
+    .mid { font: 700 20px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: middle; }
+    .cap { font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  letter-spacing: .8px; }
+    .capm { font: 400 10px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D;  letter-spacing: .8px; text-anchor: middle; }
+    .lbl { font: 500 12px 'Segoe UI', Ubuntu, sans-serif; fill: #BFA39D; }
+    .val { font: 600 12px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: end; }
+    .pill { font: 500 10px 'Segoe UI', Ubuntu, sans-serif; fill: #F8E9E6; text-anchor: middle; }
   </style>
-  <rect x="1" y="1" width="458" height="208" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-  <circle cx="34" cy="34" r="6" fill="#FFB6C1"/>
-  <circle cx="50" cy="34" r="6" fill="#7EE787"/>
-  <text x="70" y="39" class="t">languages</text>
+  <rect x="1" y="1" width="458" height="208" rx="14" fill="#120C0C" stroke="#4D3532" stroke-width="2"/>
+  <rect x="34" y="24" width="22" height="6" rx="1.5" fill="#C08A6C"/>
+  <rect x="34" y="31" width="22" height="3" rx="1.5" fill="#FFB0CA"/>
+  <rect x="34" y="35" width="22" height="6" rx="1.5" fill="#7A4A3C"/>
+  <text x="66" y="39" class="t">languages</text>
   <text x="426" y="39" class="s" text-anchor="end">@nidheerakesh</text>
-  <rect x="34" y="78" width="88" height="16" fill="#FFB6C1"/>
-  <rect x="122" y="78" width="76" height="16" fill="#B8CAE8"/>
-  <rect x="198" y="78" width="76" height="16" fill="#E6E6FA"/>
-  <rect x="274" y="78" width="70" height="16" fill="#F7C9A8"/>
-  <rect x="344" y="78" width="59" height="16" fill="#C7E3D4"/>
-  <rect x="403" y="78" width="23" height="16" fill="#D9C2E9"/>
-  <rect x="34" y="78" width="392" height="16" rx="8" fill="none" stroke="#0D1117" stroke-width="2"/>
-  <circle cx="39" cy="124" r="5" fill="#FFB6C1"/>
-  <text x="52" y="128" class="lbl">HTML</text>
-  <text x="204" y="128" class="val">22.4%</text>
-  <circle cx="239" cy="124" r="5" fill="#B8CAE8"/>
-  <text x="252" y="128" class="lbl">Python</text>
-  <text x="404" y="128" class="val">19.4%</text>
-  <circle cx="39" cy="150" r="5" fill="#E6E6FA"/>
-  <text x="52" y="154" class="lbl">CSS</text>
-  <text x="204" y="154" class="val">19.4%</text>
-  <circle cx="239" cy="150" r="5" fill="#F7C9A8"/>
-  <text x="252" y="154" class="lbl">JavaScript</text>
-  <text x="404" y="154" class="val">17.9%</text>
-  <circle cx="39" cy="176" r="5" fill="#C7E3D4"/>
-  <text x="52" y="180" class="lbl">TypeScript</text>
-  <text x="204" y="180" class="val">14.9%</text>
-  <circle cx="239" cy="176" r="5" fill="#D9C2E9"/>
-  <text x="252" y="180" class="lbl">Shell</text>
-  <text x="404" y="180" class="val">6.0%</text>
+  <rect x="34" y="78" width="76" height="16" fill="#FFB0CA"/>
+  <rect x="110" y="78" width="88" height="16" fill="#E9C7A8"/>
+  <rect x="198" y="78" width="70" height="16" fill="#E0568C"/>
+  <rect x="268" y="78" width="76" height="16" fill="#C08A6C"/>
+  <rect x="344" y="78" width="23" height="16" fill="#FFF1EA"/>
+  <rect x="367" y="78" width="59" height="16" fill="#A8717F"/>
+  <rect x="34" y="78" width="392" height="16" rx="8" fill="none" stroke="#120C0C" stroke-width="2"/>
+  <circle cx="39" cy="124" r="5" fill="#FFB0CA"/>
+  <text x="52" y="128" class="lbl">CSS</text>
+  <text x="204" y="128" class="val">19.4%</text>
+  <circle cx="239" cy="124" r="5" fill="#E9C7A8"/>
+  <text x="252" y="128" class="lbl">HTML</text>
+  <text x="404" y="128" class="val">22.4%</text>
+  <circle cx="39" cy="150" r="5" fill="#E0568C"/>
+  <text x="52" y="154" class="lbl">JavaScript</text>
+  <text x="204" y="154" class="val">17.9%</text>
+  <circle cx="239" cy="150" r="5" fill="#C08A6C"/>
+  <text x="252" y="154" class="lbl">Python</text>
+  <text x="404" y="154" class="val">19.4%</text>
+  <circle cx="39" cy="176" r="5" fill="#FFF1EA"/>
+  <text x="52" y="180" class="lbl">Shell</text>
+  <text x="204" y="180" class="val">6.0%</text>
+  <circle cx="239" cy="176" r="5" fill="#A8717F"/>
+  <text x="252" y="180" class="lbl">TypeScript</text>
+  <text x="404" y="180" class="val">14.9%</text>
 </svg>

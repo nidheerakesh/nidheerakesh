@@ -1,33 +1,33 @@
 {
   "type": "normal",
   "fileName": "profile-customize.svg",
-  "backgroundColor": "#FDF6EC",
-  "foregroundColor": "#8B5E4B",
-  "strongColor": "#FFB6C1",
-  "weakColor": "#B8CAE8",
-  "radarColor": "#E6E6FA",
+  "backgroundColor": "#FDF3F3",
+  "foregroundColor": "#6F4A42",
+  "strongColor": "#A01C56",
+  "weakColor": "#C08A6C",
+  "radarColor": "#F5DADA",
   "growingAnimation": true,
   "contribColors": [
-    "#F5EDE1",
-    "#FFE9EF",
-    "#FFD9E0",
-    "#FFB6C1",
-    "#E4A6C4"
+    "#EBD3CB",
+    "#C08A6C",
+    "#8A4B34",
+    "#E88BB0",
+    "#A01C56"
   ],
   "darkMode": {
     "type": "normal",
-    "backgroundColor": "#0D1117",
-    "foregroundColor": "#8B949E",
-    "strongColor": "#7EE787",
-    "weakColor": "#FFB6C1",
-    "radarColor": "#30363D",
+    "backgroundColor": "#120C0C",
+    "foregroundColor": "#BFA39D",
+    "strongColor": "#FF8FC0",
+    "weakColor": "#C08A6C",
+    "radarColor": "#4D3532",
     "growingAnimation": true,
     "contribColors": [
-      "#21262D",
-      "#5A2F45",
-      "#A8566F",
-      "#FFB6C1",
-      "#7EE787"
+      "#2A1A18",
+      "#5F3A28",
+      "#96705A",
+      "#E0568C",
+      "#FFB0CA"
     ]
   }
 }
