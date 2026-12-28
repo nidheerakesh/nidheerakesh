@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/cake/hero-dark-still.webp" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cake/hero-light-still.webp" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cake/hero-dark.webp" />
-    <img src="./assets/cake/hero-light.webp" alt="Nidhi Rakesh, beside a chocolate layer cake that turns from its sweet side to its dark side" width="100%" />
+    <img src="./assets/cake/hero-light.webp" alt="Nidhi Rakesh, with a small baker doll beside a chocolate cake. The cake turns into a stack of servers and the doll into a programmer" width="100%" />
   </picture>
 </a>
 
